@@ -1,0 +1,14 @@
+{
+  "name": "botarena",
+  "version": "1.0.0",
+  "description": "Deterministic replayable duel arena for autonomous bots — same seed, same outcome, verifiable log hash.",
+  "type": "module",
+  "main": "main.ts",
+  "scripts": {
+    "duel": "node main.ts duel",
+    "verify": "node main.ts verify",
+    "leaderboard": "node main.ts leaderboard",
+    "test": "node --test test/*.test.ts"
+  },
+  "license": "MIT"
+}
